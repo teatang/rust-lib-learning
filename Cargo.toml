@@ -1,0 +1,12 @@
+[package]
+name = "rust-lib-learning"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+diesel = { version = "2.1.0", features = ["sqlite", "chrono"] }
+ratatui = "0.28"
+crossterm = "0.28"
+serde = { version = "1.0", features = ["derive"] }
+serde_derive = "1.0"
+color-eyre = "0.6"
